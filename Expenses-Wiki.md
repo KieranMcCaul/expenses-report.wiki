@@ -32,5 +32,3 @@ To change the $50 allowance for each trip, go to 'Calculations.cs' and find 'iRe
 - User input such as a selection numbers are used to represent the choices, entering an invalid number or character will return an error.
 
 - When entering trip and expense costs limit these to 2 decimal places, 3 will return an error.
-
-[Survey](https://2pnrj6x0dch.typeform.com/to/McbBvsXy)
