@@ -15,13 +15,16 @@ Visual Studio is required to run the program and will need to be installed prior
 
 # Customisations
 If you wish to change staff names go to the start of 'program.cs' and find 'sNames' string array and modify the names there.
- 
-<img width="1072" alt="Names Screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/45bf6b3b-e1cf-4f93-bbf0-5f8fe75deca2">
+<img width="1343" alt="sName screenshot " src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/48ef5fa6-1766-4b0f-b64e-5cfcdb822dae">
+
 To change the $50 allowance for each trip, go to 'Calculations.cs' and find 'iRefund' integer for any changes.
-<img width="1072" alt="Refund screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/5cbf0e5d-1b6c-4dd2-939f-7f21ee14ebd4">
+<img width="1343" alt="iRefund Screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/c1754638-1c7d-41de-aa19-04be0b7566d1">
+
 
 # Troubleshooting
 - if using straight out of the zip file .Net 7.0 is required, any lower version using the program will need to set up a new project in Visual Studio and move 'Project Files' folder into the the new projects area, this may replace the 'program.cs'.
+<img width="1343" alt="Files Screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/39349b67-9811-4e11-ab17-736b2c8bcf40">
+
 
 - User input such as a selection numbers are used to represent the choices, entering an invalid number or character will return an error.
 
