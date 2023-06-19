@@ -15,15 +15,14 @@ Visual Studio is required to run the program and will need to be installed prior
 
 # Customisations
 If you wish to change staff names go to the start of 'program.cs' and find 'sNames' string array and modify the names there.
+ 
+<img width="1072" alt="Names Screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/45bf6b3b-e1cf-4f93-bbf0-5f8fe75deca2">
 To change the $50 allowance for each trip, go to 'Calculations.cs' and find 'iRefund' integer for any changes.
+<img width="1072" alt="Refund screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/5cbf0e5d-1b6c-4dd2-939f-7f21ee14ebd4">
 
 # Troubleshooting
 - if using straight out of the zip file .Net 7.0 is required, any lower version using the program will need to set up a new project in Visual Studio and move 'Project Files' folder into the the new projects area, this may replace the 'program.cs'.
 
 - User input such as a selection numbers are used to represent the choices, entering an invalid number or character will return an error.
 
-- When entering trip and expense 
-<img width="1072" alt="Names Screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/45bf6b3b-e1cf-4f93-bbf0-5f8fe75deca2">
-
-<img width="1072" alt="Refund screenshot" src="https://github.com/KieranMcCaul/expenses-report/assets/105455292/5cbf0e5d-1b6c-4dd2-939f-7f21ee14ebd4">
-costs limit these to 2 decimal places, 3 will return an error.
+- When entering trip and expense costs limit these to 2 decimal places, 3 will return an error.
